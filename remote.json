@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "configUrl": "",
-  "notice": "已切换到 GitHub 更新源。",
+  "notice": "远程可以随时把某个版本标记为必须升级。",
   "noticeUrl": "",
   "features": {
     "live": true,
@@ -12,11 +12,11 @@
     "search": true
   },
   "update": {
-    "versionCode": 4,
-    "versionName": "1.0.3",
-    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.0.3/YGBox_1.0.3.apk",
-    "changelog": "GitHub 远程更新首个版本：强制更新、sha256 校验、配置多地址回退。",
+    "versionCode": 5,
+    "versionName": "1.0.4",
+    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.0.4/YGBox_1.0.4.apk",
+    "changelog": "新增：切回前台自动检查远程配置（10 分钟节流），强制更新可远程随时开关。",
     "force": false,
-    "sha256": "3c4fc62c41f83d03c97ebc82eee278098c152fb201d8110784f4ccd908dd4053"
+    "sha256": "0e9492f09c9788579dff0c85e1160152d751360fc323bdeac2c42fab50e70e16"
   }
 }
