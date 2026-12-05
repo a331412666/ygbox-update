@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "configUrl": "",
-  "notice": "YGBox 已切换到 GitHub 更新源。",
+  "notice": "已切换到 GitHub 更新源。",
   "noticeUrl": "",
   "features": {
     "live": true,
@@ -12,11 +12,11 @@
     "search": true
   },
   "update": {
-    "versionCode": 3,
-    "versionName": "1.0.2",
-    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.0.2/YGBox_1.0.2.apk",
-    "changelog": "首个 GitHub 更新源版本。",
+    "versionCode": 4,
+    "versionName": "1.0.3",
+    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.0.3/YGBox_1.0.3.apk",
+    "changelog": "GitHub 远程更新首个版本：强制更新、sha256 校验、配置多地址回退。",
     "force": false,
-    "sha256": "59bc75193a7d11da8097bc5eed2c73912d78bcaaa3c32e39a143d2ccefbbbca9"
+    "sha256": "3c4fc62c41f83d03c97ebc82eee278098c152fb201d8110784f4ccd908dd4053"
   }
 }
