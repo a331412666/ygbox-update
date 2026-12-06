@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "configUrl": "",
-  "notice": "包体从 28MB 降到 17MB 左右，功能不变。",
+  "notice": "更新入口移到关于页面，界面更干净。",
   "noticeUrl": "",
   "features": {
     "live": true,
@@ -12,11 +12,11 @@
     "search": true
   },
   "update": {
-    "versionCode": 11,
-    "versionName": "1.1.0",
-    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.1.0/YGBox_1.1.0.apk",
-    "changelog": "精简体积：移除未使用的 Python 运行时（当前源全为远程接口，不需要 Python），包体缩小约 10MB。",
+    "versionCode": 12,
+    "versionName": "1.1.1",
+    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.1.1/YGBox_1.1.1.apk",
+    "changelog": "设置页精简：移除 GitHub 入口和「我的控制台」，软件更新移入「关于」。",
     "force": false,
-    "sha256": "b378f00729fce919e0e0442b297957f3fc4a8274aade8653bec3f6e2e27ad66e"
+    "sha256": "3a6301a9e462e83e9707324e9f5e5cc809d9a4c9d2a01148732c401ec1bb459f"
   }
 }
