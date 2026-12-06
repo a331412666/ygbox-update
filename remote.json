@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "configUrl": "",
-  "notice": "更新入口移到关于页面，界面更干净。",
+  "notice": "修复关于页闪退。",
   "noticeUrl": "",
   "features": {
     "live": true,
@@ -12,11 +12,11 @@
     "search": true
   },
   "update": {
-    "versionCode": 12,
-    "versionName": "1.1.1",
-    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.1.1/YGBox_1.1.1.apk",
-    "changelog": "设置页精简：移除 GitHub 入口和「我的控制台」，软件更新移入「关于」。",
+    "versionCode": 13,
+    "versionName": "1.1.2",
+    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.1.2/YGBox_1.1.2.apk",
+    "changelog": "修复：关于页更新卡片导致的滚动崩溃，改为定高滚动。",
     "force": false,
-    "sha256": "3a6301a9e462e83e9707324e9f5e5cc809d9a4c9d2a01148732c401ec1bb459f"
+    "sha256": "ba98ca36b4e28669ac5b8061eba5a0fce7d2bec00aef8ebe2e3130a6f5e2b4b8"
   }
 }
