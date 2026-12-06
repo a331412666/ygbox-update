@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "configUrl": "",
-  "notice": "打开即可用，无需手动添加订阅源。",
+  "notice": "界面换成可爱风，播放自动全屏，包体减小。",
   "noticeUrl": "",
   "features": {
     "live": true,
@@ -12,11 +12,11 @@
     "search": true
   },
   "update": {
-    "versionCode": 9,
-    "versionName": "1.0.8",
-    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.0.8/YGBox_1.0.8.apk",
-    "changelog": "内置订阅源：首次启动自动配置，并导出一份本地副本可离线导入。",
+    "versionCode": 10,
+    "versionName": "1.0.9",
+    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.0.9/YGBox_1.0.9.apk",
+    "changelog": "可爱风主题（蜜桃粉 + Vibrant）、播放强制全屏、Python 只打包 pyc 减小体积。",
     "force": false,
-    "sha256": "4858f73e24c3386fd0eaaad797e2baf827fb513d4f9308d77933b8dd52854772"
+    "sha256": "f6a770f80582d411c0ba13144fbe3ac391f27cfdb3ccd720f9db7896779d04ba"
   }
 }
