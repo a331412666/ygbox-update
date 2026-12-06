@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "configUrl": "",
-  "notice": "修好了收藏打不开的问题。",
+  "notice": "收藏打不开的问题彻底修好。",
   "noticeUrl": "",
   "features": {
     "live": true,
@@ -12,11 +12,11 @@
     "search": true
   },
   "update": {
-    "versionCode": 18,
-    "versionName": "1.1.7",
-    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.1.7/YGBox_1.1.7.apk",
-    "changelog": "修复收藏点开拿不到资源：来源站点已失效的收藏改为按片名搜索，不再进必然失败的详情页。",
+    "versionCode": 19,
+    "versionName": "1.1.8",
+    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.1.8/YGBox_1.1.8.apk",
+    "changelog": "修复收藏点开被直接踢回：源报错时停留在详情页并按片名搜索其他源。",
     "force": false,
-    "sha256": "7c8076377703e915128365f3fb558b89f441b74226db7032cd00d05eb99205c7"
+    "sha256": "fdcc5957ebfb30c8ff65f9bb0992df43bbcaa2a8a319e6a50db05eefcddf2695"
   }
 }
