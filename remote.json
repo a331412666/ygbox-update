@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "configUrl": "",
-  "notice": "默认播放参数优化，免责声明更新。",
+  "notice": "修复播放卡顿、起播慢的问题。",
   "noticeUrl": "",
   "features": {
     "live": true,
@@ -12,11 +12,11 @@
     "search": true
   },
   "update": {
-    "versionCode": 15,
-    "versionName": "1.1.4",
-    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.1.4/YGBox_1.1.4.apk",
-    "changelog": "播放设置默认值填充（缓存/预加载等按推荐值补齐，不覆盖已选项）；关于页免责声明重写。",
+    "versionCode": 16,
+    "versionName": "1.1.5",
+    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.1.5/YGBox_1.1.5.apk",
+    "changelog": "修复播放变慢：1.1.4 默认开启的「边播边缓存」与「下一集预载」会抢带宽，已回滚为关闭。",
     "force": false,
-    "sha256": "627b7254fa6dccbc26e20c3d85f990bc3cc3aed49b7205fec5bd30ae39e09790"
+    "sha256": "ff1869200396c14b148c9347feb826fddb3172b35c24b51aa68be0beaf285e9e"
   }
 }
