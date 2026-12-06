@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "configUrl": "",
-  "notice": "去掉分发网址，弹幕一键开关。",
+  "notice": "默认播放参数优化，免责声明更新。",
   "noticeUrl": "",
   "features": {
     "live": true,
@@ -12,11 +12,11 @@
     "search": true
   },
   "update": {
-    "versionCode": 14,
-    "versionName": "1.1.3",
-    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.1.3/YGBox_1.1.3.apk",
-    "changelog": "关于页去掉打包分发地址；播放器弹幕按钮改为短按直接开关弹幕、长按进设置。",
+    "versionCode": 15,
+    "versionName": "1.1.4",
+    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.1.4/YGBox_1.1.4.apk",
+    "changelog": "播放设置默认值填充（缓存/预加载等按推荐值补齐，不覆盖已选项）；关于页免责声明重写。",
     "force": false,
-    "sha256": "02e67bf426dea5393c14a4180b3ba590ab2a60220332b5000ca87ee33c9f5902"
+    "sha256": "627b7254fa6dccbc26e20c3d85f990bc3cc3aed49b7205fec5bd30ae39e09790"
   }
 }
