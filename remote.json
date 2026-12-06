@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "configUrl": "",
-  "notice": "界面换成可爱风，播放自动全屏，包体减小。",
+  "notice": "包体从 28MB 降到 17MB 左右，功能不变。",
   "noticeUrl": "",
   "features": {
     "live": true,
@@ -12,11 +12,11 @@
     "search": true
   },
   "update": {
-    "versionCode": 10,
-    "versionName": "1.0.9",
-    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.0.9/YGBox_1.0.9.apk",
-    "changelog": "可爱风主题（蜜桃粉 + Vibrant）、播放强制全屏、Python 只打包 pyc 减小体积。",
+    "versionCode": 11,
+    "versionName": "1.1.0",
+    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.1.0/YGBox_1.1.0.apk",
+    "changelog": "精简体积：移除未使用的 Python 运行时（当前源全为远程接口，不需要 Python），包体缩小约 10MB。",
     "force": false,
-    "sha256": "f6a770f80582d411c0ba13144fbe3ac391f27cfdb3ccd720f9db7896779d04ba"
+    "sha256": "b378f00729fce919e0e0442b297957f3fc4a8274aade8653bec3f6e2e27ad66e"
   }
 }
