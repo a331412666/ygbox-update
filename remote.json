@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "configUrl": "",
-  "notice": "修复播放卡顿、起播慢的问题。",
+  "notice": "起播更快，解析失败也能更快重试。",
   "noticeUrl": "",
   "features": {
     "live": true,
@@ -12,11 +12,11 @@
     "search": true
   },
   "update": {
-    "versionCode": 16,
-    "versionName": "1.1.5",
-    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.1.5/YGBox_1.1.5.apk",
-    "changelog": "修复播放变慢：1.1.4 默认开启的「边播边缓存」与「下一集预载」会抢带宽，已回滚为关闭。",
+    "versionCode": 17,
+    "versionName": "1.1.6",
+    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.1.6/YGBox_1.1.6.apk",
+    "changelog": "加快获取播放信息：解析超时压到 10 秒、解析线程池扩容、m3u8 净化默认关闭。",
     "force": false,
-    "sha256": "ff1869200396c14b148c9347feb826fddb3172b35c24b51aa68be0beaf285e9e"
+    "sha256": "09b8591713de9c7b5ecb18c111265e3af1041e2fa8258e9276996f0e5a4174f1"
   }
 }
