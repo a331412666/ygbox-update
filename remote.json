@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "configUrl": "",
-  "notice": "界面细节优化。",
+  "notice": "打开即可用，无需手动添加订阅源。",
   "noticeUrl": "",
   "features": {
     "live": true,
@@ -12,11 +12,11 @@
     "search": true
   },
   "update": {
-    "versionCode": 8,
-    "versionName": "1.0.7",
-    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.0.7/YGBox_1.0.7.apk",
-    "changelog": "界面打磨：设置页头部加自维护标识，强制更新弹窗加图标与更清晰的标题排版。",
+    "versionCode": 9,
+    "versionName": "1.0.8",
+    "apkUrl": "https://github.com/a331412666/ygbox-update/releases/download/1.0.8/YGBox_1.0.8.apk",
+    "changelog": "内置订阅源：首次启动自动配置，并导出一份本地副本可离线导入。",
     "force": false,
-    "sha256": "94e033a35aa20448b75350f1b6300daf3888b7fd2036e16d46738ab30dece5f5"
+    "sha256": "4858f73e24c3386fd0eaaad797e2baf827fb513d4f9308d77933b8dd52854772"
   }
 }
